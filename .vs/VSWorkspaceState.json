@@ -1,0 +1,13 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\src",
+    "\\src\\app",
+    "\\src\\app\\layout",
+    "\\src\\app\\reports",
+    "\\src\\app\\shared",
+    "\\src\\app\\shared\\constant"
+  ],
+  "SelectedNode": "\\src\\app\\shared\\constant\\Contant.ts",
+  "PreviewInSolutionExplorer": false
+}
